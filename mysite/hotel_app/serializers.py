@@ -138,7 +138,7 @@ class HotelDetailSerializers(serializers.ModelSerializer):
     hotel_images = ImageHotelSerializers(read_only=True, many=True)
     review = ReviewSerializers(read_only=True, many=True)
     get_avg_rating = serializers.SerializerMethodField()
-    get_count_rating = serializers.SerializerMethodField
+    get_count_rating = serializers.SerializerMethodField()
     class Meta:
         model = Hotel
         fields = ['id','hotel_name','hotel_image','hotel_images','country','city','get_avg_rating','get_count_rating','service',
